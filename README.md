@@ -42,7 +42,7 @@
 | **2023** · Foundation | HTML, CSS | Advanced ⭐⭐⭐⭐⭐ |
 | **2023–2024** · Leadership | Git, GitHub, VS Code, Postman | Expert Leader ⭐⭐⭐⭐⭐⭐⭐⭐ |
 | **2024** · Programming | C++ | Beginner ⭐⭐⭐ |
-| **2024–2025** · Enterprise | Python, MySQL, PostgreSQL | — |
+| **2024–2025** · Enterprise | Python, MySQL, PostgreSQL | Advanced ⭐⭐⭐⭐ |
 | **2025–2026** · Full-Stack | PHP, Laravel, Vue, React, Node.js | Advanced ⭐⭐⭐⭐⭐ |
 
 ---
