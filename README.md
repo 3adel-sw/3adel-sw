@@ -16,22 +16,19 @@
 - 🎨 I care about clean, fast, and user-friendly interfaces with maintainable code.
 - 🌱 Currently deepening my skills in building complete applications end to end.
 - 🤝 Open to Front-End roles and Full Stack projects.
+- 📊 **3+ years** Front-End · **1+ year** Back-End · **20+ clients** served · **30+ projects** delivered
 
 ---
 
 ## 💼 Experience
 
+**Front-End Developer · Codexa** (Nov 2025 – Present)
+- Building and maintaining front-end features for client projects.
+
 **Front-End Developer & Project Reviewer · ERC** (Dec 2024 – Mar 2025)
 - Built and maintained responsive websites using React.js.
 - Collaborated with UI/UX designers and back-end developers.
 - Reviewed and improved front-end code for multiple student projects.
-
-**Front-End Developer · Codexa** (Nov 2025 – Present)
-
-**3+ years Front-End · 1+ year Back-End**
-
-- 🧑‍💼 **20+ clients** served
-- 🚀 **30+ projects** delivered
 
 ---
 
@@ -40,7 +37,7 @@
 | Timeline | Technology Focus | Proficiency Level |
 |---|---|---|
 | **2023** · Foundation | HTML, CSS | Advanced ⭐⭐⭐⭐⭐ |
-| **2023–2024** · Leadership | Git, GitHub, VS Code, Postman | Expert Leader ⭐⭐⭐⭐⭐⭐⭐⭐ |
+| **2023–2024** · Leadership | Git, GitHub, VS Code, Postman | Expert ⭐⭐⭐⭐⭐ |
 | **2024** · Programming | C++ | Beginner ⭐⭐⭐ |
 | **2024–2025** · Enterprise | Python, MySQL, PostgreSQL | Advanced ⭐⭐⭐⭐ |
 | **2025–2026** · Full-Stack | PHP, Laravel, Vue, React, Node.js | Advanced ⭐⭐⭐⭐⭐ |
@@ -56,25 +53,25 @@
 
 ## 🧠 Skills
 
-### 🖥️ Backend Excellence
+### 🖥️ Backend
 <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,ts,prisma,redis,docker,nginx&theme=dark" alt="Backend skills" />
 
-![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white) ![Laragon](https://img.shields.io/badge/Laragon-0F5C8C?logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-DC382D?logoColor=white) ![Laragon](https://img.shields.io/badge/Laragon-0F5C8C?logoColor=white)
 
-### 🎨 Frontend Mastery
+### 🎨 Frontend
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,bootstrap,jquery&theme=dark" alt="Frontend skills" />
 
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?logo=alpinedotjs&logoColor=black) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?logo=reactrouter&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?logo=reactquery&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-433E38?logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?logo=framer&logoColor=white) ![i18next](https://img.shields.io/badge/i18next-26A69A?logo=i18next&logoColor=white)
+![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?logo=alpinedotjs&logoColor=black) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?logo=reactrouter&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?logo=reactquery&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-433E38?logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?logo=framer&logoColor=white) ![i18next](https://img.shields.io/badge/i18next-26A69A?logo=i18next&logoColor=white) ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?logoColor=white)
 
-### 🗄️ Databases & Infrastructure
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,nginx&theme=dark" alt="Databases and infrastructure" />
+### 🗄️ Databases
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Databases" />
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
 
 ### 🧰 Development Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,docker&theme=dark" alt="Development tools" />
 
-![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?logo=googlechrome&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-DC382D?logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?logo=googlechrome&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?logo=eslint&logoColor=white)
 
 ### 🗺️ Technology Proficiency Matrix
 
@@ -118,33 +115,26 @@ mindmap
       Laragon
 ```
 
-<!-- Edit these lists to match your real stack -->
-
 ---
 
 ## 🚀 Featured Projects
 
 ### 🧩 Full Stack Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| **Onsyntax** | [PLACEHOLDER: one-line description] | Laravel · React 19 · Vite · Tailwind CSS 4 · TanStack Query · React Router 7 · i18next · Axios · ESLint |
-| **Ninjaco** | [PLACEHOLDER: one-line description] | [PLACEHOLDER] |
-| **LMS Dashboard and Website** | [PLACEHOLDER: one-line description] | [PLACEHOLDER] |
-| **Codexa** | [PLACEHOLDER: one-line description] | [PLACEHOLDER] |
-| **Leap** | [PLACEHOLDER: one-line description] | React 19 · TanStack Start · TanStack Router · TanStack Query · TanStack Form · Tailwind CSS 4 · Vite · TypeScript · Zod · Firebase · LiveKit · Cloudflare Workers · Playwright · Biome · Bun |
-| **Coach Adel** | [PLACEHOLDER: one-line description] | Laravel · React 19 · Vite · Tailwind CSS 4 · React Router · Framer Motion · i18next · Recharts · Axios |
-| [**Laurz Lab**](https://github.com/3adel-sw/front-laurus-lab) | [PLACEHOLDER: one-line description] | React · Vite · Tailwind CSS 4 · React Router · TanStack Query · React Hook Form · Zod · Zustand · i18next · Vitest · Playwright |
-| **Ayman Portfolio** | [PLACEHOLDER: one-line description] | Laravel · Vite · Tailwind CSS 3 · Alpine.js · Axios · PostCSS |
-| **Barcody** | [PLACEHOLDER: one-line description] | Laravel · React 19 · Vite · Tailwind CSS 4 · React Router · Axios · react-datepicker · react-international-phone |
-
-<!-- Add each project's repo or live link once confirmed -->
+| Project | Stack |
+|---|---|
+| **Onsyntax** | Laravel · React 19 · Vite · Tailwind CSS 4 · TanStack Query · React Router 7 · i18next · Axios · ESLint |
+| **Leap** | React 19 · TanStack Start · TanStack Router · TanStack Query · TanStack Form · Tailwind CSS 4 · Vite · TypeScript · Zod · Firebase · LiveKit · Cloudflare Workers · Playwright · Biome · Bun |
+| **Coach Adel** | Laravel · React 19 · Vite · Tailwind CSS 4 · React Router · Framer Motion · i18next · Recharts · Axios |
+| [**Laurz Lab**](https://github.com/3adel-sw/front-laurus-lab) | React · Vite · Tailwind CSS 4 · React Router · TanStack Query · React Hook Form · Zod · Zustand · i18next · Vitest · Playwright |
+| **Ayman Portfolio** | Laravel · Vite · Tailwind CSS 3 · Alpine.js · Axios · PostCSS |
+| **Barcody** | Laravel · React 19 · Vite · Tailwind CSS 4 · React Router · Axios · react-datepicker · react-international-phone |
 
 ### 🎨 Front-End Practice
 
 | Project | Description | Stack |
 |---|---|---|
-| [make-a-image-editor-using-javascript](https://github.com/3adel-sw/make-a-image-editor-using-javascript) | Browser-based image editor | ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) |
+| [make-a-image-editor-using-javascript](https://github.com/3adel-sw/make-a-image-editor-using-javascript) | Browser-based image editor | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) |
 | [Profile-HTML-CSS](https://github.com/3adel-sw/Profile-HTML-CSS) | Personal profile page | ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) |
 | [Website-Iphone-13Pro-Max](https://github.com/3adel-sw/Website-Iphone-13Pro-Max) | Product landing page | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) |
 | [project-5-BootStrap-5](https://github.com/3adel-sw/porject-5-BootStrap-5) | Bootstrap 5 project | ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white) |
@@ -165,7 +155,6 @@ mindmap
 <p align="center">
   <a href="https://linkedin.com/in/adel-mahmoud"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:adel6dola6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://PLACEHOLDER"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://wa.me/201064620610"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
